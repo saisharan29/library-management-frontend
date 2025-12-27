@@ -1,33 +1,28 @@
 function register() {
-    let user = document.getElementById("regUsername").value;
-    let pass = document.getElementById("regPassword").value;
+  const user = document.getElementById("regUser").value;
+  const pass = document.getElementById("regPass").value;
 
-    if (user === "" || pass === "") {
-        alert("Fill all fields");
-        return;
-    }
+  localStorage.setItem("user", user);
+  localStorage.setItem("pass", pass);
 
-    localStorage.setItem("user", user);
-    localStorage.setItem("pass", pass);
-
-    alert("Registration successful");
-    window.location.href = "index.html";
+  alert("Registration successful");
+  window.location.href = "index.html";
 }
 
 function login() {
-    let user = document.getElementById("username").value;
-    let pass = document.getElementById("password").value;
+  const user = document.getElementById("loginUser").value;
+  const pass = document.getElementById("loginPass").value;
 
-    let storedUser = localStorage.getItem("user");
-    let storedPass = localStorage.getItem("pass");
+  const savedUser = localStorage.getItem("user");
+  const savedPass = localStorage.getItem("pass");
 
-    if (user === storedUser && pass === storedPass) {
-        window.location.href = "dashboard.html";
-    } else {
-        alert("Invalid credentials");
-    }
+  if (user === savedUser && pass === savedPass) {
+    window.location.href = "dashboard.html";
+  } else {
+    alert("Invalid credentials");
+  }
 }
 
 function logout() {
-    window.location.href = "index.html";
+  window.location.href = "index.html";
 }

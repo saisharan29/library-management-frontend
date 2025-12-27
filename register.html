@@ -5,18 +5,17 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="container">
+    <h2>User Registration</h2>
 
-<div class="container">
-  <h2>User Registration</h2>
+    <input type="text" id="regUser" placeholder="Username">
+    <input type="password" id="regPass" placeholder="Password">
 
-  <input type="text" placeholder="Name">
-  <input type="email" placeholder="Email">
-  <input type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
 
-  <button>Register</button>
+    <p>Already registered? <a href="index.html">Login</a></p>
+  </div>
 
-  <p>Already have account? <a href="index.html">Login</a></p>
-</div>
-
+  <script src="js/auth.js"></script>
 </body>
 </html>
